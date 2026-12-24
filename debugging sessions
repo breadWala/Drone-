@@ -1,0 +1,19 @@
+# Current issue  that I am facinig 
+ 1) esc 4 is not  turning on  when we send it 1000 us pwm signals similar to the other electronic speed controllers.One of the   primary reasons to do so is to to synchronize thrust vs pwm for all 
+  electronic speed controllers .Current debugging sessions is focused on addressing this issue.
+  2) the behaviour of the esc is as follows- we flash the esp with the code and it starts sending 1000 us signals on various pins to the 4 esc's to arm them but  esc4 doesnt arm .It does arm when
+  we press the reset button on the esp .It only starts responding at 1200 us pwm signal to 1500 .
+  3) Current hypo thesis - When we hit the reset button - the gpio drops to 0v ( 0s pwm ) 
+  and then as we flash it with arming signal and then thrust signal ,it magically starts to work.
+  4)making step by step debugging procedure for debugging session 2 ( debugging ses1 involved checking gnd continuities 
+    and cold solder joints ) 
+
+
+## Debugging session 2 
+    1- s1(delayed arming signal)- we pull pwm the pin low ie 0v for 5 to 10s  and thne output 1000-- we are checking  what kind of beep esc 4 emits - we will then give 1150 us , 1300 ,1450 signal and 1000 us pwm signal.
+        ###observation - it armed succeessfully with a short+long beep on 1000 us
+                        - starting with a low rpm at 1150 and then spun like it had rent to pay with cash or ass this month  on giving 1300 ,1450 us signal
+                        - 1000 us signal again to 0 rpm
+    2. s2-
+                     
+ 
