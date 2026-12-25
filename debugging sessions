@@ -14,6 +14,7 @@
         ###observation - it armed succeessfully with a short+long beep on 1000 us
                         - starting with a low rpm at 1150 and then spun like it had rent to pay with cash or ass this month  on giving 1300 ,1450 us signal
                         - 1000 us signal again to 0 rpm
-    2. s2-
+    2. s2-repeatability of the above ( will checck for 3  tries ) 
+    
                      
  
